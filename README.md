@@ -2,7 +2,7 @@
 
 **Desenvolvedora FullStack**
 
-Desenvolvedora de software e de tecnologias web e mobile. Tenho experiência com React, C#, .NET, SQL.
+Desenvolvedora de software e de tecnologias web e mobile. Tenho experiência com Ruby on Rails, React, C#, .NET, SQL.
 
 Atuo com metodologias ágeis como Scrum e utilizo ferramentas como Figma, Git/GitHub e Monday.com para garantir prototipação eficiente, versionamento confiável e organização de projetos.
 
@@ -25,6 +25,8 @@ Meu perfil combina curiosidade técnica, aprendizado rápido e um olhar atento p
 
 ### 🤖 Linguagens e Tecnologias
 
+<img align="left" alt="Ruby" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ruby/ruby-original.svg" />
+<img align="left" alt="Ruby on Rails" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rails/rails-plain.svg" />
 <img align="left" alt="HTML" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
 <img align="left" alt="CSS" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
 <img align="left" alt="JavaScript" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
@@ -47,7 +49,7 @@ Meu perfil combina curiosidade técnica, aprendizado rápido e um olhar atento p
   />
   <img 
     height="180em"
-    src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" 
+    src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" 
   />
 </p>
 
