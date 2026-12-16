@@ -33,7 +33,7 @@ Meu perfil combina curiosidade técnica, aprendizado rápido e um olhar atento p
 <img align="left" alt=".NET" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-plain-wordmark.svg" />
 <img align="left" alt="SQL" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
 <img align="left" alt="Git" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
-<img align="left" alt="GitHub" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" />
+<img align="left" alt="GitHub" width="30px" src="https://cdn.simpleicons.org/github/8b949e" />
 <img align="left" alt="Figma" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" />
 
 <br/><br/>
@@ -43,11 +43,11 @@ Meu perfil combina curiosidade técnica, aprendizado rápido e um olhar atento p
 <p align="center">
   <img 
     height="180em"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AnaBeatrizVictorio&theme=tokyonight" 
+    src="./profile-summary-card-output/tokyonight/3-stats.svg" 
   />
   <img 
     height="180em"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AnaBeatrizVictorio&theme=tokyonight" 
+    src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" 
   />
 </p>
 
